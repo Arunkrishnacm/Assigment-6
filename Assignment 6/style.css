@@ -1,0 +1,36 @@
+body{
+   background-image: linear-gradient(to right, #d7d2cc 0%, #304352 100%);;
+}
+.main{
+  
+    margin-top: 26px;
+
+  display: flex;
+  justify-content: center;
+}
+.button{
+  display: flex;
+  justify-content: center;
+  border-bottom: 20px;
+ 
+    margin-bottom: 26px;
+
+}
+button{
+   border-radius: 6px;
+   background-color: rgb(49, 69, 49);
+    color: #d7d2cc;
+    box-shadow: 3px 3px;
+}
+.container{
+  margin-top: 100px;
+  border: 1px solid;
+  margin-left: auto;
+  margin-right: auto;
+    width: 340.6px;
+    border-radius: 8px;
+    background-color: #404548;
+    color: #d7d2cc;
+   box-shadow: 10px 10px;
+
+}
